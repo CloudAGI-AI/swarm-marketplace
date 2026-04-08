@@ -1,0 +1,11 @@
+{
+  "name": "@swarm/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Solana program interaction layer using 8004-solana SDK",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@solana/spl-token": "^0.4.0"
+  }
+}
